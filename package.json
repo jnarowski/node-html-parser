@@ -1,61 +1,62 @@
 {
-	"name": "node-html-parser",
-	"version": "2.0.1",
-	"description": "A very fast HTML parser, generating a simplified DOM, with basic element query support.",
-	"main": "dist/index.js",
-	"types": "dist/index.d.ts",
-	"scripts": {
-		"test": "mocha",
-		"build": "gulp",
-		"pretest": "gulp",
-		"prepare": "gulp"
-	},
-	"keywords": [
-		"fast html parser nodejs typescript"
-	],
-	"author": "Xiaoyi Shi <ashi009@gmail.com>",
-	"contributors": [
-		"taoqf<tao_qiufeng@126.com>"
-	],
-	"license": "MIT",
-	"dependencies": {
-		"he": "1.1.1"
-	},
-	"devDependencies": {
-		"@types/entities": "latest",
-		"@types/he": "latest",
-		"@types/node": "latest",
-		"blanket": "latest",
-		"del": "latest",
-		"gulp": "latest",
-		"gulp-sequence": "latest",
-		"gulp-shell": "latest",
-		"mocha": "latest",
-		"should": "latest",
-		"spec": "latest",
-		"travis-cov": "latest",
-		"typescript": "next"
-	},
-	"config": {
-		"blanket": {
-			"pattern": "./dist/index.js",
-			"data-cover-never": [
-				"node_modules"
-			]
-		},
-		"travis-cov": {
-			"threshold": 70
-		}
-	},
-	"directories": {
-		"test": "test"
-	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/taoqf/node-fast-html-parser.git"
-	},
-	"bugs": {
-		"url": "https://github.com/taoqf/node-fast-html-parser/issues"
-	},
-	"homepage": "https://github.com/taoqf/node-fast-html-parser"
+  "name": "node-html-parser",
+  "version": "2.2.5",
+  "description": "A very fast HTML parser, generating a simplified DOM, with basic element query support.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "mocha",
+    "build": "node init && gulp",
+    "pretest": "gulp",
+    "prepare": "gulp"
+  },
+  "keywords": [
+    "fast html parser nodejs typescript"
+  ],
+  "author": "Xiaoyi Shi <ashi009@gmail.com>",
+  "contributors": [
+    "taoqf<tao_qiufeng@126.com>"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "he": "1.1.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/entities": "latest",
+    "@types/he": "latest",
+    "@types/node": "latest",
+    "blanket": "latest",
+    "del": "latest",
+    "gulp": "latest",
+    "gulp-sequence": "latest",
+    "gulp-shell": "latest",
+    "mocha": "latest",
+    "should": "latest",
+    "spec": "latest",
+    "travis-cov": "latest",
+    "typescript": "next"
+  },
+  "config": {
+    "blanket": {
+      "pattern": "./dist/index.js",
+      "data-cover-never": [
+        "node_modules"
+      ]
+    },
+    "travis-cov": {
+      "threshold": 70
+    }
+  },
+  "directories": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/taoqf/node-fast-html-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/taoqf/node-fast-html-parser/issues"
+  },
+  "homepage": "https://github.com/taoqf/node-fast-html-parser"
 }
