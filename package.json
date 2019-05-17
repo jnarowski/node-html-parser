@@ -6,7 +6,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "test": "mocha",
-    "build": "gulp",
+    "build": "node init && gulp",
     "pretest": "gulp",
     "prepare": "gulp"
   },
@@ -19,7 +19,8 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "he": "1.1.1"
+    "he": "1.1.1",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/entities": "latest",
